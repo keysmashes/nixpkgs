@@ -19,6 +19,8 @@ python3Packages.buildPythonApplication (finalAttrs: {
     hash = "sha256-4u/tp+KQMfgo8zS4INB8MJBOLgHqMBj3Tk2yj7Sp3YU=";
   };
 
+  dontCheckPythonMetadata = true; # package is "unicode" not "unicode-paracode" https://github.com/NixOS/nixpkgs/issues/608011
+
   nativeBuildInputs = [ installShellFiles ];
 
   build-system = with python3Packages; [ setuptools ];
